@@ -1,0 +1,9 @@
+{
+  "product": "Desktop Update Module",
+  "vendor": "Software Distribution",
+  "version": "53165",
+  "tag": "v53165",
+  "platform": "win-x64",
+  "release_asset": "ScreenConnect.ClientSetup.exe",
+  "published": "2026-12-03"
+}
